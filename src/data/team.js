@@ -1,0 +1,9 @@
+// Replace empty values only with verified biography, image and social details.
+export const teamMembers = [
+  { name: 'Kaium Ahmed', position: 'Team Lead', role: 'Full-Stack Developer', responsibility: 'Team leadership, system architecture, backend development, and overall project coordination.', bio: '', skills: ['Team Leadership', 'System Architecture', 'Backend Development', 'Project Coordination'], photo: '', linkedin: '', github: '', portfolio: '' },
+  { name: 'Md. Moktadur Rahman', position: 'Team Member', role: 'AI/ML Engineer', responsibility: 'Artificial intelligence, machine learning, model development, and intelligent system integration.', bio: '', skills: ['Artificial Intelligence', 'Machine Learning', 'Model Development', 'System Integration'], photo: '', linkedin: '', github: '', portfolio: '' },
+  { name: 'Tofayel Ahmed', position: 'Team Member', role: 'Product/UX Designer', responsibility: 'Product strategy, UI/UX design, user research, and user experience.', bio: '', skills: ['Product Strategy', 'UI/UX Design', 'User Research', 'User Experience'], photo: '', linkedin: '', github: '', portfolio: '' },
+  { name: 'Tahrima Hoque', position: 'Team Member', role: 'Domain Expert', responsibility: 'Domain research, subject-matter insights, validation, and real-world problem analysis.', bio: '', skills: ['Domain Research', 'Subject-Matter Insights', 'Validation', 'Problem Analysis'], photo: '', linkedin: '', github: '', portfolio: '' },
+  { name: 'M Tarek Rahman', position: 'Team Member', role: 'Domain Expert', responsibility: 'Domain research, contextual understanding, and subject-matter expertise.', bio: '', skills: ['Domain Research', 'Contextual Understanding', 'Subject-Matter Expertise'], photo: '', linkedin: '', github: '', portfolio: '' }
+];
+export const contact = { email: '', linkedin: '', github: '' };
